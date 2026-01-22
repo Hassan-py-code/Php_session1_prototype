@@ -1,0 +1,52 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&family=Kaushan+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+body{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-family: "Poppins", sans-serif;
+     height: 100vh;
+     background-color: rgba(239, 230, 230, 0.527);
+}
+
+h1{
+     text-align: center;
+}
+
+form{
+      background-color: #00bfff;
+      padding: 30px 5rem;
+      border-radius: 10px;
+}
+
+.form_group input{
+    
+     padding: 0.5rem 50px;
+     border-radius: 5px;
+     outline: none;
+     border: 2px solid #115268a9;
+}
+
+
+.form_group input:hover{
+      background-color: #f0f5f9;
+}
+
+.form_group label{
+      font-weight: 600;
+}
+
+.btn{
+     margin-top: 15px;
+     padding: 0.43rem 40px;
+     border-radius: 3px;
+     background-color: #00bfffc0;
+     cursor: pointer;
+     border: 2px solid #115268a9;
+     font-weight: 600;
+}
+
+
